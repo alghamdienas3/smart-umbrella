@@ -1,5 +1,5 @@
 [index.html](https://github.com/user-attachments/files/36600164/index.html)
-# smart-umbrella<!doctype html>
+
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
